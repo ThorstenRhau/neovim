@@ -117,6 +117,19 @@ require('fzf-lua').setup({
     fzf_opts = { ['--history'] = vim.fn.stdpath('data') .. '/fzf_search_hist' },
     rg_opts = rg_opts,
   },
+  blines = {
+    -- ivy's swiper winopts function drops the global treesitter.fzf_colors = false
+    winopts = function()
+      return {
+        split = ('botright %snew +set\\ nobl'):format(math.ceil(vim.o.lines / 3)),
+        treesitter = { fzf_colors = false },
+      }
+    end,
+  },
+  -- these pickers default to their own fzf_colors table; true restores the full theme
+  command_history = { fzf_colors = true },
+  search_history = { fzf_colors = true },
+  highlights = { fzf_colors = true },
   manpages = { cmd = 'cat ' .. manpages .. ' 2>/dev/null || man -k .' },
   previewers = { builtin = { limit_b = 200 * 1024 } },
   winopts = {
