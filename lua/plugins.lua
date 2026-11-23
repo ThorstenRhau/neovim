@@ -91,7 +91,7 @@ local rg_opts = table.concat({
   '--color=always',
   '--smart-case',
   '--max-columns=4096',
-  '--glob=!.git/',
+  '--glob-not=.git/',
   '-e',
 }, ' ')
 
