@@ -266,4 +266,6 @@ require('mini.align').setup({
 
 -- Claude Code bridge
 
-require('brygga').setup()
+require('brygga').setup({
+  auto_start = false,
+})
