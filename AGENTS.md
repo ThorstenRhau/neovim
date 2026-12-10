@@ -1,6 +1,6 @@
 # Neovim Configuration
 
-Small personal Lua configuration for Neovim 0.12.x and compatible stable
+Small personal Lua configuration for Neovim 0.13 and compatible stable
 releases.
 
 ## Layout and conventions

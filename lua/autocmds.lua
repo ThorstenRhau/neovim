@@ -1,10 +1,10 @@
 local group = vim.api.nvim_create_augroup('editor', { clear = true })
 
--- Flash yanked text once
-vim.api.nvim_create_autocmd('TextYankPost', {
+-- Flash yanked and put text once
+vim.api.nvim_create_autocmd({ 'TextYankPost', 'TextPutPost' }, {
   group = group,
   callback = function()
-    vim.hl.on_yank()
+    vim.hl.hl_op()
   end,
 })
 

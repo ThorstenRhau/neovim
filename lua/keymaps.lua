@@ -88,9 +88,7 @@ map('n', '<leader>sw', function()
   fzf.grep_cword({ rg_opts = rg_opts:gsub('%-%-smart%-case', '--ignore-case') })
 end, { desc = 'Word under cursor (ignore case)' })
 
-map('n', '<leader>o', function()
-  vim.ui.open(vim.api.nvim_buf_get_name(0))
-end, { desc = 'Open in default app' })
+map('n', '<leader>o', '<cmd>Open<cr>', { desc = 'Open in default app' })
 
 -- Code
 

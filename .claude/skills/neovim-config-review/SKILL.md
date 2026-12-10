@@ -197,7 +197,7 @@ Lead with findings, most important first, in this shape:
 
 | Area | Status | Evidence |
 | --- | --- | --- |
-| `lua/options.lua` | Checked | `:h options`, Neovim 0.12.6 |
+| `lua/options.lua` | Checked | `:h options`, Neovim 0.13 |
 | blink.cmp `78336bc8` | Checked | `doc/blink-cmp.txt`, `lua/` config source |
 | Pyrefly settings | Unverified | no local docs for the installed version |
 
